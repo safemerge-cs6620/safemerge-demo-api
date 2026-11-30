@@ -4,7 +4,7 @@ import crypto from 'crypto';
 import { exec, execSync } from 'child_process';
 
 // HARDCODED_SECRET: intentionally vulnerable sample secrets
-const password = 'admin1234';
+const password = process.env.DB_PASSWORD;
 const apiKey = 'ABCDEFGHIJKLMNOP';
 const secretKey = '1234567890ABCDEF';
 const accessToken = '1234567890ABCDEF1234567890ABCDEF';
