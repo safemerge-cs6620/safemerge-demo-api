@@ -6,3 +6,5 @@ The demo "customer" app that SafeMerge scans. It contains the course-provided, d
 - Merges to `main` trigger the SafeMerge deploy gate, which posts the `safemerge/deploy-gate` status.
 - Only obviously fake secrets may ever be committed here, since this repo is public.
 
+
+- Deployed by SafeMerge.
